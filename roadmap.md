@@ -1,11 +1,11 @@
 # Tasks
-- [ ] Fix Higher/Lower invalid barriers using current Deriv proposal rules; preserve +0.61, validate scanned entries before purchases, never guess offsets.
-- [ ] Implement approved full brief: unified public-market dashboard, digit studio, explainable supported signals and paper lifecycle.
-- [ ] Add proposal confirmation, credential clearing and bounded risk safeguards across manual and batch orders.
-- [ ] Inspect referenced repositories and document any unavailable source features.
+- [x] Fix Higher/Lower invalid barriers using current Deriv proposal rules; preserve +0.61, validate scanned entries before purchases, never guess offsets.
+- [x] Implement approved full brief: unified public-market dashboard, digit studio, explainable supported signals and paper lifecycle.
+- [x] Add proposal confirmation, credential clearing and bounded risk safeguards across manual and batch orders.
+- [x] Inspect referenced repositories and document any unavailable source features.
 - [ ] Verify new rules, terminal controls and mobile/desktop layouts; identify broker validation blockers.
-- [ ] Add one-tap +0.5 / -0.5 concurrent barrier batches with independent confirmed results, and rename the app.
-- [ ] Coordinate double-order dispatch and expiry, and test paired execution.
+- [x] Add one-tap +0.5 / -0.5 concurrent barrier batches with independent confirmed results, and rename the app.
+- [x] Coordinate double-order dispatch and expiry, and test paired execution.
 - [x] Add a live mining-style console and demo-only strategy comparison.
 - [x] Enforce adjustable balance-based stake protection without weakening confirmation rules.
 - [x] Verify risk rules, real-result accounting, and console controls (27 tests and browser checks).
